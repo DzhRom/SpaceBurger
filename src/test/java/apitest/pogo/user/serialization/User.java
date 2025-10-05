@@ -1,4 +1,4 @@
-package apitest.pogo.user.deserialization;
+package apitest.pogo.user.serialization;
 
 import lombok.Getter;
 import lombok.Setter;
