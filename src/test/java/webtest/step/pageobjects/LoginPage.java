@@ -18,4 +18,16 @@ public class LoginPage {
         return $("[class='button_button__33qZ0 button_button_type_primary__1O7Bx button_button_size_medium__3zxIa']").as("Кнопка Войти");
     }
 
+    public SelenideElement errorMessagePassword(){
+        return $("[class='input__error text_type_main-default']").as("Сообщение Некорректныц пароль");
+    }
+
+    public SelenideElement mainPage(){
+        return $("[class='text text_type_main-large mb-5 mt-10']").as("Главный экран");
+    }
+
+    public SelenideElement logInPage(){
+        return $("[class='Auth_login__3hAey']").as("Страница входа");
+    }
+
 }
