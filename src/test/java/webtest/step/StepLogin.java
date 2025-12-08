@@ -1,10 +1,6 @@
 package webtest.step;
 
-import org.openqa.selenium.WebDriver;
-import webtest.TestLogin;
 import webtest.step.pageobjects.LoginPage;
-
-import java.time.Duration;
 
 import static com.codeborne.selenide.Condition.enabled;
 import static com.codeborne.selenide.logevents.SelenideLogger.step;
@@ -32,12 +28,10 @@ public class StepLogin {
         });
     }
 
-    public boolean stepDisplayErrorMessagePassword(WebDriver driver){
+    public boolean stepDisplayErrorMessagePassword(){
         step("Проверка на появление сообщения Некорректный пароль", ()-> {
-            Duration duration = Duration.ofSeconds(1);
-            driver.manage().timeouts().implicitlyWait(duration);
-        });
-        return loginPage.errorMessagePassword().shouldBe(enabled).isDisplayed();
+                    });
+        return loginPage.errorMessagePassword().isDisplayed();
     }
 
     public void stepSetDataLogin(String email, String password){

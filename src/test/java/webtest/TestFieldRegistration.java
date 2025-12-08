@@ -30,7 +30,6 @@ public class TestFieldRegistration {
 
     @AfterEach
     public void tearDown() {
-
         driver.quit();
     }
 
