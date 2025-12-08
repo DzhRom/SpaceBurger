@@ -1,7 +1,6 @@
 package webtest.step;
 
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.support.ui.WebDriverWait;
 import webtest.step.pageobjects.RegistrationPage;
 
 import java.time.Duration;
@@ -12,18 +11,19 @@ import static com.codeborne.selenide.logevents.SelenideLogger.step;
 public class StepRegistration {
     RegistrationPage registrationPage = new RegistrationPage();
 
+
     public void stepSetValueFieldName(String name){
         step("Ввести значение в поле Имя", ()-> {
             registrationPage.fieldName().shouldBe(enabled).setValue(name);
         });
     }
 
-    public void stepSetValueFielEmail(String value){
+
+    public void stepSetValueFieldEmail(String value){
         step("Ввести в поле Email", () ->{
             registrationPage.fieldEmail().get(1).shouldBe(enabled).setValue(value);
         });
     }
-
 
 
     public void stepSetValueFieldPassword(String value){
@@ -56,7 +56,7 @@ public class StepRegistration {
 
     public void setUserData(String name, String email, String password){
         stepSetValueFieldName(name);
-        stepSetValueFielEmail(email);
+        stepSetValueFieldEmail(email);
         stepSetValueFieldPassword(password);
     }
 }

@@ -1,12 +1,13 @@
 package webtest;
 
-import apitest.pogo.user.deserialization.UserJson;
+import apitest.pogo.user.serilialization.UserJson;
 import apitest.step.ApiStepUsers;
 import com.codeborne.selenide.WebDriverRunner;
 
-import net.datafaker.Faker;
+import jdk.jfr.Description;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvFileSource;
@@ -43,7 +44,8 @@ public class TestRegistration {
         driver.quit();
     }
 
-
+    @Description("Тест регистрации пользователя")
+    @DisplayName("test Register User")
     @ParameterizedTest
     @CsvFileSource(resources = "creatUser.csv")
     void testRegisterUser(String name, String email, String password, boolean expected) {
@@ -59,6 +61,8 @@ public class TestRegistration {
         assertTrue(stepRegistration.stepEnabledErrorPassword(driver));}
     }
 
+    @Description("Тест повторной регистрации существующего пользователя ")
+    @DisplayName("test Repeat Registration")
     @Test
     void testRepeatRegistration(){
         userLog = fakerUser.fakerUser();

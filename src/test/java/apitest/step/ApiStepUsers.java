@@ -1,6 +1,6 @@
 package apitest.step;
 
-import apitest.pogo.user.deserialization.UserJson;
+import apitest.pogo.user.serilialization.UserJson;
 import io.restassured.response.ValidatableResponse;
 import io.restassured.specification.RequestSpecification;
 import org.apache.commons.lang3.StringUtils;

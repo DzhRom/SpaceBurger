@@ -1,5 +1,5 @@
 package webtest.step.pageobjects.models;
-import apitest.pogo.user.deserialization.UserJson;
+import apitest.pogo.user.serilialization.UserJson;
 import net.datafaker.Faker;
 
 public class FakerUser {

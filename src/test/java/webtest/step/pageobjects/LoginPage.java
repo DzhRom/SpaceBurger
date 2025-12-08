@@ -19,7 +19,7 @@ public class LoginPage {
     }
 
     public SelenideElement errorMessagePassword(){
-        return $("[class='input__error text_type_main-default']").as("Сообщение Некорректныц пароль");
+        return $("[class='input__error text_type_main-default']").as("Сообщение Некорректный пароль");
     }
 
     public SelenideElement mainPage(){
